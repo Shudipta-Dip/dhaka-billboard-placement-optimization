@@ -62,6 +62,6 @@ The repository is organized to follow the data pipeline sequentially:
 
 ## Reference Literature
 
-This project’s assumptions regarding peak-hour congestion tails and structural road capacity in Dhaka are grounded in academic literature from the Bangladesh University of Engineering and Technology (BUET):
+This project's core data scraping methodology is grounded in academic literature as cited below:
 
-Hoque, M. S., & Mahmud, S. M. S. (2005). Traffic data collection operations using probe vehicle technique in Dhaka city. *Proceedings of the Eastern Asia Society for Transportation Studies*, *5*, 1419-1434.
+Rahman, M. M., & Nower, N. (2024). Inferring Traffic Patterns of Dhaka City: A Spatio-temporal Analysis over a Year. Research Square. https://doi.org/10.21203/rs.3.rs-3827938/v1
