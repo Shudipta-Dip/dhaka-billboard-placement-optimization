@@ -1,0 +1,9 @@
+segment_name,anchor_name,lat,lng,late_night_pois_osm,open_24_7_count,night_visibility_index,poi_examples,osm_status
+Azampur -> Airport,Azampur Bus Stand,23.8773,90.3884,5,1,6.5,Pizzaburg Uttara Branch; Burger Lab; Cheez; Madchef; Fino,ok
+Airport -> Kuril,Airport Overbridge,23.8527,90.4002,0,0,0.0,,Expecting value: line 1 column 1 (char 0)
+Kuril -> Badda,Kuril Bishwa Road,23.8265,90.42,4,2,5.2,fuel; fast_food; নিকুঞ্জ মডেল সার্ভিস সেন্টার; সিটি ওভারসিস সিএনজি স্টেশন,ok
+Badda -> Rampura,Badda Link Road,23.779,90.4281,13,0,16.9,"Agrani Bank Limited, Badda Branch; Al Sami Hospital; pharmacy; Dental Clinic; clinic",ok
+Rampura -> Malibag,Rampura Bridge / BTV Office,23.7553,90.4228,2,1,2.6,Royal Pharma; Madrasatul Manar Al-Islamia,ok
+Malibag -> Shantinagar,Malibag Rail Gate,23.7413,90.4175,14,2,18.2,Party House; আল-বারাকাহ জেনারেল হাসপাতাল; ঢাকা ব্যাংক শাহজাহানপুর শাখা; ঢাকা ব্যাংক এটিএম; আনসার-ভিডিপি ব্যাংক,ok
+Shantinagar -> Gulisthan,Shantinagar Mor,23.7318,90.4142,77,3,100.0,Bird Eye Restaurent; Agrani Bank; Janata Bank; EXIM Bank,ok
+(Terminal),Gulisthan,23.7261,90.4082,2,1,2.6,"toilets; Sonali Bank PLC | City Building Branch, Public sector bank, Nagar Bhaban, Dhaka",ok

@@ -1,0 +1,673 @@
+segment_id,segment_name,day_of_week,time_slot,typical_min_minutes,typical_max_minutes,route_name,distance_km,ses_weight,scraped_at
+1a,Azampur -> Airport,Sun,12:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:12:52.780591
+1a,Azampur -> Airport,Sun,12:30 AM,5,10,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:13:22.129565
+1a,Azampur -> Airport,Sun,1:00 AM,5,10,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:14:06.066514
+1a,Azampur -> Airport,Sun,1:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:14:52.766493
+1a,Azampur -> Airport,Sun,2:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:15:48.110927
+1a,Azampur -> Airport,Sun,2:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:16:54.519673
+1a,Azampur -> Airport,Sun,3:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:18:02.544227
+1a,Azampur -> Airport,Sun,3:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:18:16.419467
+1a,Azampur -> Airport,Sun,4:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:18:31.915764
+1a,Azampur -> Airport,Sun,4:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:18:47.264186
+1a,Azampur -> Airport,Sun,5:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:19:02.719537
+1a,Azampur -> Airport,Sun,5:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:19:19.963946
+1a,Azampur -> Airport,Sun,6:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:19:36.730300
+1a,Azampur -> Airport,Sun,6:30 AM,4,10,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:19:52.794004
+1a,Azampur -> Airport,Sun,7:00 AM,5,10,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:20:09.994007
+1a,Azampur -> Airport,Sun,7:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:22:37.029277
+1a,Azampur -> Airport,Sun,8:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:22:50.644369
+1a,Azampur -> Airport,Sun,8:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:23:09.535960
+1a,Azampur -> Airport,Sun,9:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:23:26.876892
+1a,Azampur -> Airport,Sun,9:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:23:47.146360
+1a,Azampur -> Airport,Sun,10:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:24:07.249557
+1a,Azampur -> Airport,Sun,10:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:24:24.069402
+1a,Azampur -> Airport,Sun,11:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:24:42.220374
+1a,Azampur -> Airport,Sun,11:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:24:58.883342
+1a,Azampur -> Airport,Sun,12:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:25:13.858672
+1a,Azampur -> Airport,Sun,12:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:25:29.479399
+1a,Azampur -> Airport,Sun,1:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:25:49.522736
+1a,Azampur -> Airport,Sun,1:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:26:05.830362
+1a,Azampur -> Airport,Sun,2:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:26:20.969291
+1a,Azampur -> Airport,Sun,2:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:26:35.848231
+1a,Azampur -> Airport,Sun,3:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:26:49.080439
+1a,Azampur -> Airport,Sun,3:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:27:16.809664
+1a,Azampur -> Airport,Sun,4:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:27:40.331850
+1a,Azampur -> Airport,Sun,4:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:27:58.738106
+1a,Azampur -> Airport,Sun,5:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:28:13.959442
+1a,Azampur -> Airport,Sun,5:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:28:29.326394
+1a,Azampur -> Airport,Sun,6:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:28:42.719857
+1a,Azampur -> Airport,Sun,6:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:29:09.022907
+1a,Azampur -> Airport,Sun,7:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:29:23.969120
+1a,Azampur -> Airport,Sun,7:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:29:37.944186
+1a,Azampur -> Airport,Sun,8:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:29:52.314169
+1a,Azampur -> Airport,Sun,8:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:30:05.379772
+1a,Azampur -> Airport,Sun,9:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:30:20.111038
+1a,Azampur -> Airport,Sun,9:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:30:35.063880
+1a,Azampur -> Airport,Sun,10:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:30:48.017566
+1a,Azampur -> Airport,Sun,10:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:31:02.769502
+1a,Azampur -> Airport,Sun,11:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:31:15.679770
+1a,Azampur -> Airport,Sun,11:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:31:29.544013
+1a,Azampur -> Airport,Mon,12:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:31:45.229672
+1a,Azampur -> Airport,Mon,12:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:31:58.294402
+1a,Azampur -> Airport,Mon,1:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:32:11.293818
+1a,Azampur -> Airport,Mon,1:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:32:25.244310
+1a,Azampur -> Airport,Mon,2:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:32:38.169627
+1a,Azampur -> Airport,Mon,2:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:32:53.243983
+1a,Azampur -> Airport,Mon,3:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:33:07.219513
+1a,Azampur -> Airport,Mon,3:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:33:20.170587
+1a,Azampur -> Airport,Mon,4:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:33:34.064166
+1a,Azampur -> Airport,Mon,4:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:33:48.002591
+1a,Azampur -> Airport,Mon,5:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:34:02.179528
+1a,Azampur -> Airport,Mon,5:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:34:19.729395
+1a,Azampur -> Airport,Mon,6:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:34:35.929540
+1a,Azampur -> Airport,Mon,6:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:34:51.160664
+1a,Azampur -> Airport,Mon,7:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:35:07.433503
+1a,Azampur -> Airport,Mon,7:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:35:21.310701
+1a,Azampur -> Airport,Mon,8:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:35:34.991866
+1a,Azampur -> Airport,Mon,8:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:35:47.669698
+1a,Azampur -> Airport,Mon,9:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:36:00.319524
+1a,Azampur -> Airport,Mon,9:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:36:14.343923
+1a,Azampur -> Airport,Mon,10:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:36:28.094085
+1a,Azampur -> Airport,Mon,10:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:36:40.914426
+1a,Azampur -> Airport,Mon,11:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:36:55.782660
+1a,Azampur -> Airport,Mon,11:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:37:08.679400
+1a,Azampur -> Airport,Mon,12:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:37:21.679559
+1a,Azampur -> Airport,Mon,12:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:37:35.604890
+1a,Azampur -> Airport,Mon,1:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:37:49.050792
+1a,Azampur -> Airport,Mon,1:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:38:04.128293
+1a,Azampur -> Airport,Mon,2:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:38:23.660676
+1a,Azampur -> Airport,Mon,2:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:38:38.994361
+1a,Azampur -> Airport,Mon,3:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:38:51.966275
+1a,Azampur -> Airport,Mon,3:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:39:06.664064
+1a,Azampur -> Airport,Mon,4:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:39:23.829520
+1a,Azampur -> Airport,Mon,4:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:39:37.319358
+1a,Azampur -> Airport,Mon,5:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:39:50.719342
+1a,Azampur -> Airport,Mon,5:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:40:04.119520
+1a,Azampur -> Airport,Mon,6:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:40:16.558619
+1a,Azampur -> Airport,Mon,6:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:40:30.044329
+1a,Azampur -> Airport,Mon,7:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:40:45.419759
+1a,Azampur -> Airport,Mon,7:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:40:58.929363
+1a,Azampur -> Airport,Mon,8:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:41:12.315443
+1a,Azampur -> Airport,Mon,8:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:41:25.619654
+1a,Azampur -> Airport,Mon,9:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:41:45.829688
+1a,Azampur -> Airport,Mon,9:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:42:04.116528
+1a,Azampur -> Airport,Mon,10:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:42:20.069735
+1a,Azampur -> Airport,Mon,10:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:42:40.080017
+1a,Azampur -> Airport,Mon,11:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:42:59.078032
+1a,Azampur -> Airport,Mon,11:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:43:25.294598
+1a,Azampur -> Airport,Tue,12:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:43:45.869732
+1a,Azampur -> Airport,Tue,12:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:43:59.584635
+1a,Azampur -> Airport,Tue,1:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:44:19.187793
+1a,Azampur -> Airport,Tue,1:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:44:38.212803
+1a,Azampur -> Airport,Tue,2:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:44:47.088341
+1a,Azampur -> Airport,Tue,2:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:45:11.160872
+1a,Azampur -> Airport,Tue,3:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:45:26.289139
+1a,Azampur -> Airport,Tue,3:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:45:39.835464
+1a,Azampur -> Airport,Tue,4:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:45:55.898423
+1a,Azampur -> Airport,Tue,4:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:46:13.448321
+1a,Azampur -> Airport,Tue,5:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:46:42.519505
+1a,Azampur -> Airport,Tue,5:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:46:59.580945
+1a,Azampur -> Airport,Tue,6:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:47:20.457653
+1a,Azampur -> Airport,Tue,6:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:47:38.358575
+1a,Azampur -> Airport,Tue,7:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:47:53.244211
+1a,Azampur -> Airport,Tue,7:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:48:06.994257
+1a,Azampur -> Airport,Tue,8:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:48:20.766674
+1a,Azampur -> Airport,Tue,8:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:48:33.444422
+1a,Azampur -> Airport,Tue,9:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:48:46.769320
+1a,Azampur -> Airport,Tue,9:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:49:01.494389
+1a,Azampur -> Airport,Tue,10:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:49:21.219389
+1a,Azampur -> Airport,Tue,10:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:49:33.894000
+1a,Azampur -> Airport,Tue,11:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:49:49.194211
+1a,Azampur -> Airport,Tue,11:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:50:01.844010
+1a,Azampur -> Airport,Tue,12:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:50:14.819676
+1a,Azampur -> Airport,Tue,12:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:50:28.316348
+1a,Azampur -> Airport,Tue,1:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:50:41.035441
+1a,Azampur -> Airport,Tue,1:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:50:56.720200
+1a,Azampur -> Airport,Tue,2:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:51:12.746581
+1a,Azampur -> Airport,Tue,2:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:51:27.689866
+1a,Azampur -> Airport,Tue,3:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:51:40.419521
+1a,Azampur -> Airport,Tue,3:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:51:54.994331
+1a,Azampur -> Airport,Tue,4:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:52:09.444129
+1a,Azampur -> Airport,Tue,4:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:52:22.911524
+1a,Azampur -> Airport,Tue,5:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:52:36.544235
+1a,Azampur -> Airport,Tue,5:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:52:55.306641
+1a,Azampur -> Airport,Tue,6:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:53:11.739888
+1a,Azampur -> Airport,Tue,6:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:53:28.234592
+1a,Azampur -> Airport,Tue,7:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:53:44.748611
+1a,Azampur -> Airport,Tue,7:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:54:01.294917
+1a,Azampur -> Airport,Tue,8:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:54:15.868761
+1a,Azampur -> Airport,Tue,8:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:54:36.394882
+1a,Azampur -> Airport,Tue,9:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:54:52.635964
+1a,Azampur -> Airport,Tue,9:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:55:10.153779
+1a,Azampur -> Airport,Tue,10:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:55:24.895201
+1a,Azampur -> Airport,Tue,10:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:55:51.449501
+1a,Azampur -> Airport,Tue,11:00 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:56:16.870277
+1a,Azampur -> Airport,Tue,11:30 PM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:56:30.880129
+1a,Azampur -> Airport,Wed,12:00 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:57:24.303186
+1a,Azampur -> Airport,Wed,12:30 AM,4,9,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:57:58.683886
+1a,Azampur -> Airport,Wed,1:00 AM,5,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:58:38.307121
+1a,Azampur -> Airport,Wed,1:30 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T22:59:17.115387
+1a,Azampur -> Airport,Wed,2:00 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:00:01.833418
+1a,Azampur -> Airport,Wed,2:30 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:00:52.623000
+1a,Azampur -> Airport,Wed,3:00 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:01:50.438677
+1a,Azampur -> Airport,Wed,3:30 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:02:38.503179
+1a,Azampur -> Airport,Wed,4:00 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:03:19.644332
+1a,Azampur -> Airport,Wed,4:30 AM,4,11,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:03:55.584962
+1a,Azampur -> Airport,Wed,5:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:04:10.651783
+1a,Azampur -> Airport,Wed,5:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:04:34.932623
+1a,Azampur -> Airport,Wed,6:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:05:06.393726
+1a,Azampur -> Airport,Wed,6:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:05:29.447868
+1a,Azampur -> Airport,Wed,7:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:05:54.740534
+1a,Azampur -> Airport,Wed,7:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:06:17.558683
+1a,Azampur -> Airport,Wed,8:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:06:33.928704
+1a,Azampur -> Airport,Wed,8:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:06:53.200040
+1a,Azampur -> Airport,Wed,9:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:07:10.300288
+1a,Azampur -> Airport,Wed,9:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:07:41.082992
+1a,Azampur -> Airport,Wed,10:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:08:03.152564
+1a,Azampur -> Airport,Wed,10:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:08:24.684098
+1a,Azampur -> Airport,Wed,11:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:08:47.497000
+1a,Azampur -> Airport,Wed,11:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:09:08.854505
+1a,Azampur -> Airport,Wed,12:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:09:23.079224
+1a,Azampur -> Airport,Wed,12:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:09:37.194165
+1a,Azampur -> Airport,Wed,1:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:09:51.455038
+1a,Azampur -> Airport,Wed,1:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:10:07.092288
+1a,Azampur -> Airport,Wed,2:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:10:22.772703
+1a,Azampur -> Airport,Wed,2:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:10:43.169354
+1a,Azampur -> Airport,Wed,3:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:10:55.839552
+1a,Azampur -> Airport,Wed,3:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:11:12.426787
+1a,Azampur -> Airport,Wed,4:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:11:35.047619
+1a,Azampur -> Airport,Wed,4:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:11:50.718756
+1a,Azampur -> Airport,Wed,5:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:12:20.828389
+1a,Azampur -> Airport,Wed,5:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:12:45.391459
+1a,Azampur -> Airport,Wed,6:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:13:10.046000
+1a,Azampur -> Airport,Wed,6:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:13:30.459075
+1a,Azampur -> Airport,Wed,7:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:13:56.413589
+1a,Azampur -> Airport,Wed,7:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:14:18.260586
+1a,Azampur -> Airport,Wed,8:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:14:34.585517
+1a,Azampur -> Airport,Wed,8:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:14:50.911977
+1a,Azampur -> Airport,Wed,9:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:15:08.570305
+1a,Azampur -> Airport,Wed,9:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:15:29.806752
+1a,Azampur -> Airport,Wed,10:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:15:47.007634
+1a,Azampur -> Airport,Wed,10:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:16:13.771768
+1a,Azampur -> Airport,Wed,11:00 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:16:30.885043
+1a,Azampur -> Airport,Wed,11:30 PM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:16:51.287184
+1a,Azampur -> Airport,Thu,12:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:17:11.880659
+1a,Azampur -> Airport,Thu,12:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:17:30.315365
+1a,Azampur -> Airport,Thu,1:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:17:46.510907
+1a,Azampur -> Airport,Thu,1:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:18:01.394162
+1a,Azampur -> Airport,Thu,2:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:18:15.629644
+1a,Azampur -> Airport,Thu,2:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:18:37.731160
+1a,Azampur -> Airport,Thu,3:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:18:54.551073
+1a,Azampur -> Airport,Thu,3:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:19:14.577493
+1a,Azampur -> Airport,Thu,4:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:19:35.008542
+1a,Azampur -> Airport,Thu,4:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:19:52.385568
+1a,Azampur -> Airport,Thu,5:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:20:07.781258
+1a,Azampur -> Airport,Thu,5:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:20:24.429929
+1a,Azampur -> Airport,Thu,6:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:20:42.097040
+1a,Azampur -> Airport,Thu,6:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:20:56.536187
+1a,Azampur -> Airport,Thu,7:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:21:13.093948
+1a,Azampur -> Airport,Thu,7:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:21:31.497737
+1a,Azampur -> Airport,Thu,8:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:21:46.179298
+1a,Azampur -> Airport,Thu,8:30 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:22:00.504432
+1a,Azampur -> Airport,Thu,9:00 AM,4,8,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:22:16.960955
+1a,Azampur -> Airport,Thu,9:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:22:37.331580
+1a,Azampur -> Airport,Thu,10:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:22:53.544214
+1a,Azampur -> Airport,Thu,10:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:23:16.047470
+1a,Azampur -> Airport,Thu,11:00 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:23:58.415700
+1a,Azampur -> Airport,Thu,11:30 AM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:24:21.576394
+1a,Azampur -> Airport,Thu,12:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:24:40.023321
+1a,Azampur -> Airport,Thu,12:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:25:01.394401
+1a,Azampur -> Airport,Thu,1:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:25:22.918761
+1a,Azampur -> Airport,Thu,1:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:25:46.426303
+1a,Azampur -> Airport,Thu,2:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:26:06.145567
+1a,Azampur -> Airport,Thu,2:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:26:38.443910
+1a,Azampur -> Airport,Thu,3:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:27:07.346165
+1a,Azampur -> Airport,Thu,3:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:27:31.200318
+1a,Azampur -> Airport,Thu,4:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:27:55.631167
+1a,Azampur -> Airport,Thu,4:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:28:16.292061
+1a,Azampur -> Airport,Thu,5:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:28:38.139669
+1a,Azampur -> Airport,Thu,5:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:29:01.936410
+1a,Azampur -> Airport,Thu,6:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:29:21.733688
+1a,Azampur -> Airport,Thu,6:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:29:56.467664
+1a,Azampur -> Airport,Thu,7:00 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:30:28.897651
+1a,Azampur -> Airport,Thu,7:30 PM,5,12,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:30:45.829595
+1a,Azampur -> Airport,Thu,8:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:31:15.856137
+1a,Azampur -> Airport,Thu,8:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:31:32.108237
+1a,Azampur -> Airport,Thu,9:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:31:54.379649
+1a,Azampur -> Airport,Thu,9:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:32:22.604371
+1a,Azampur -> Airport,Thu,10:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:32:50.629936
+1a,Azampur -> Airport,Thu,10:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:33:07.539965
+1a,Azampur -> Airport,Thu,11:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:33:21.199394
+1a,Azampur -> Airport,Thu,11:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:33:35.777740
+1a,Azampur -> Airport,Fri,12:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:33:53.040448
+1a,Azampur -> Airport,Fri,12:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:34:08.363013
+1a,Azampur -> Airport,Fri,1:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:34:25.615358
+1a,Azampur -> Airport,Fri,1:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:34:46.617559
+1a,Azampur -> Airport,Fri,2:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:35:01.076198
+1a,Azampur -> Airport,Fri,2:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:35:16.493303
+1a,Azampur -> Airport,Fri,3:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:35:30.917906
+1a,Azampur -> Airport,Fri,3:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:35:44.459639
+1a,Azampur -> Airport,Fri,4:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:35:58.806857
+1a,Azampur -> Airport,Fri,4:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:36:13.611484
+1a,Azampur -> Airport,Fri,5:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:36:29.270585
+1a,Azampur -> Airport,Fri,5:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:36:44.762750
+1a,Azampur -> Airport,Fri,6:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:37:00.555452
+1a,Azampur -> Airport,Fri,6:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:37:14.878779
+1a,Azampur -> Airport,Fri,7:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:37:31.003838
+1a,Azampur -> Airport,Fri,7:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:37:45.216402
+1a,Azampur -> Airport,Fri,8:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:37:59.844938
+1a,Azampur -> Airport,Fri,8:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:38:13.260204
+1a,Azampur -> Airport,Fri,9:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:38:26.563864
+1a,Azampur -> Airport,Fri,9:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:38:41.460696
+1a,Azampur -> Airport,Fri,10:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:38:55.824358
+1a,Azampur -> Airport,Fri,10:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:39:09.119779
+1a,Azampur -> Airport,Fri,11:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:39:24.462294
+1a,Azampur -> Airport,Fri,11:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:39:38.136879
+1a,Azampur -> Airport,Fri,12:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:39:51.498817
+1a,Azampur -> Airport,Fri,12:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:40:06.069623
+1a,Azampur -> Airport,Fri,1:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:40:19.454020
+1a,Azampur -> Airport,Fri,1:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:40:34.727852
+1a,Azampur -> Airport,Fri,2:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:40:50.041320
+1a,Azampur -> Airport,Fri,2:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:41:05.454253
+1a,Azampur -> Airport,Fri,3:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:41:18.832654
+1a,Azampur -> Airport,Fri,3:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:41:34.168482
+1a,Azampur -> Airport,Fri,4:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:41:49.647339
+1a,Azampur -> Airport,Fri,4:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:42:04.187283
+1a,Azampur -> Airport,Fri,5:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:42:18.439467
+1a,Azampur -> Airport,Fri,5:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:42:32.842998
+1a,Azampur -> Airport,Fri,6:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:42:46.147707
+1a,Azampur -> Airport,Fri,6:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:43:00.463950
+1a,Azampur -> Airport,Fri,7:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:43:19.873393
+1a,Azampur -> Airport,Fri,7:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:43:34.460784
+1a,Azampur -> Airport,Fri,8:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:43:48.786255
+1a,Azampur -> Airport,Fri,8:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:44:02.120365
+1a,Azampur -> Airport,Fri,9:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:44:17.385802
+1a,Azampur -> Airport,Fri,9:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:44:32.668299
+1a,Azampur -> Airport,Fri,10:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:44:46.124788
+1a,Azampur -> Airport,Fri,10:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:45:01.838151
+1a,Azampur -> Airport,Fri,11:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:45:16.094828
+1a,Azampur -> Airport,Fri,11:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:45:30.788868
+1a,Azampur -> Airport,Sat,12:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:45:46.687621
+1a,Azampur -> Airport,Sat,12:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:46:00.053780
+1a,Azampur -> Airport,Sat,1:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:46:13.380628
+1a,Azampur -> Airport,Sat,1:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:46:27.822256
+1a,Azampur -> Airport,Sat,2:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:46:41.254282
+1a,Azampur -> Airport,Sat,2:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:46:56.633134
+1a,Azampur -> Airport,Sat,3:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:47:10.952895
+1a,Azampur -> Airport,Sat,3:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:47:24.561457
+1a,Azampur -> Airport,Sat,4:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:47:38.907652
+1a,Azampur -> Airport,Sat,4:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:47:53.482226
+1a,Azampur -> Airport,Sat,5:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:48:07.815208
+1a,Azampur -> Airport,Sat,5:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:48:23.182578
+1a,Azampur -> Airport,Sat,6:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:48:38.531516
+1a,Azampur -> Airport,Sat,6:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:48:53.000520
+1a,Azampur -> Airport,Sat,7:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:49:09.021707
+1a,Azampur -> Airport,Sat,7:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:49:23.510719
+1a,Azampur -> Airport,Sat,8:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:49:38.122800
+1a,Azampur -> Airport,Sat,8:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:49:51.539444
+1a,Azampur -> Airport,Sat,9:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:50:04.983949
+1a,Azampur -> Airport,Sat,9:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:50:19.371458
+1a,Azampur -> Airport,Sat,10:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:50:33.754534
+1a,Azampur -> Airport,Sat,10:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:50:47.164097
+1a,Azampur -> Airport,Sat,11:00 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:51:03.480370
+1a,Azampur -> Airport,Sat,11:30 AM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:51:16.939974
+1a,Azampur -> Airport,Sat,12:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:51:30.515320
+1a,Azampur -> Airport,Sat,12:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:51:45.011968
+1a,Azampur -> Airport,Sat,1:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:51:58.560584
+1a,Azampur -> Airport,Sat,1:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:52:13.928267
+1a,Azampur -> Airport,Sat,2:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:52:29.173556
+1a,Azampur -> Airport,Sat,2:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:52:44.699653
+1a,Azampur -> Airport,Sat,3:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:52:59.039315
+1a,Azampur -> Airport,Sat,3:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:53:14.364937
+1a,Azampur -> Airport,Sat,4:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:53:29.730413
+1a,Azampur -> Airport,Sat,4:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:53:44.693205
+1a,Azampur -> Airport,Sat,5:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:54:00.980092
+1a,Azampur -> Airport,Sat,5:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:54:15.348780
+1a,Azampur -> Airport,Sat,6:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:54:28.632434
+1a,Azampur -> Airport,Sat,6:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:54:42.999394
+1a,Azampur -> Airport,Sat,7:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:54:58.329689
+1a,Azampur -> Airport,Sat,7:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:55:12.655632
+1a,Azampur -> Airport,Sat,8:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:55:26.962518
+1a,Azampur -> Airport,Sat,8:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:55:41.008532
+1a,Azampur -> Airport,Sat,9:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:55:56.377604
+1a,Azampur -> Airport,Sat,9:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:56:11.675014
+1a,Azampur -> Airport,Sat,10:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:56:29.069198
+1a,Azampur -> Airport,Sat,10:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:56:44.329654
+1a,Azampur -> Airport,Sat,11:00 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:56:57.881660
+1a,Azampur -> Airport,Sat,11:30 PM,5,14,via N3 and Dhaka - Mymensingh Rd/N3,3.3,1.4,2026-03-26T23:57:13.369687
+3a,Badda -> Rampura,Sun,12:00 AM,12,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-26T23:59:27.944526
+3a,Badda -> Rampura,Sun,12:30 AM,7,15,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:00:25.086037
+3a,Badda -> Rampura,Sun,1:00 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:01:08.153261
+3a,Badda -> Rampura,Sun,1:30 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:02:01.069583
+3a,Badda -> Rampura,Sun,2:00 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:02:43.594597
+3a,Badda -> Rampura,Sun,2:30 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:03:22.595188
+3a,Badda -> Rampura,Sun,3:00 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:04:01.844233
+3a,Badda -> Rampura,Sun,3:30 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:04:50.086727
+3a,Badda -> Rampura,Sun,4:00 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:05:41.773717
+3a,Badda -> Rampura,Sun,4:30 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:06:25.075458
+3a,Badda -> Rampura,Sun,5:00 AM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:07:10.885658
+3a,Badda -> Rampura,Sun,5:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:07:49.684246
+3a,Badda -> Rampura,Sun,6:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:08:10.986112
+3a,Badda -> Rampura,Sun,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:08:34.725940
+3a,Badda -> Rampura,Sun,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:08:54.965830
+3a,Badda -> Rampura,Sun,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:09:13.177523
+3a,Badda -> Rampura,Sun,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:09:31.074528
+3a,Badda -> Rampura,Sun,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:09:48.992173
+3a,Badda -> Rampura,Sun,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:10:06.632068
+3a,Badda -> Rampura,Sun,9:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:10:42.668278
+3a,Badda -> Rampura,Sun,10:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:11:03.263877
+3a,Badda -> Rampura,Sun,10:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:11:28.076693
+3a,Badda -> Rampura,Sun,11:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:11:56.995931
+3a,Badda -> Rampura,Sun,11:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:12:21.135377
+3a,Badda -> Rampura,Sun,12:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:12:45.786471
+3a,Badda -> Rampura,Sun,12:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:13:10.872147
+3a,Badda -> Rampura,Sun,1:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:13:36.473357
+3a,Badda -> Rampura,Sun,1:30 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:14:14.011889
+3a,Badda -> Rampura,Sun,2:00 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:14:45.932328
+3a,Badda -> Rampura,Sun,2:30 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:15:17.407833
+3a,Badda -> Rampura,Sun,3:00 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:15:53.185941
+3a,Badda -> Rampura,Sun,3:30 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:16:28.733768
+3a,Badda -> Rampura,Sun,4:00 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:17:21.570592
+3a,Badda -> Rampura,Sun,4:30 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:18:06.483533
+3a,Badda -> Rampura,Sun,5:00 PM,7,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:18:42.564543
+3a,Badda -> Rampura,Sun,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:19:31.261449
+3a,Badda -> Rampura,Sun,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:20:20.677415
+3a,Badda -> Rampura,Sun,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:21:00.426432
+3a,Badda -> Rampura,Sun,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:22:06.445359
+3a,Badda -> Rampura,Sun,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:23:16.659581
+3a,Badda -> Rampura,Sun,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:24:19.804128
+3a,Badda -> Rampura,Sun,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:25:26.969169
+3a,Badda -> Rampura,Sun,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:26:28.566320
+3a,Badda -> Rampura,Sun,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:27:34.284227
+3a,Badda -> Rampura,Sun,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:28:39.596942
+3a,Badda -> Rampura,Sun,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:29:48.757892
+3a,Badda -> Rampura,Sun,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:30:58.919321
+3a,Badda -> Rampura,Sun,11:30 PM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:31:39.344309
+3a,Badda -> Rampura,Mon,12:00 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:32:27.529688
+3a,Badda -> Rampura,Mon,12:30 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:33:07.359013
+3a,Badda -> Rampura,Mon,1:00 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:33:51.384935
+3a,Badda -> Rampura,Mon,1:30 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:34:35.744171
+3a,Badda -> Rampura,Mon,2:00 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:35:21.031495
+3a,Badda -> Rampura,Mon,2:30 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:36:03.494474
+3a,Badda -> Rampura,Mon,3:00 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:36:47.320401
+3a,Badda -> Rampura,Mon,3:30 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:37:30.682688
+3a,Badda -> Rampura,Mon,4:00 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:38:15.805523
+3a,Badda -> Rampura,Mon,4:30 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:39:01.208551
+3a,Badda -> Rampura,Mon,5:00 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:39:48.043675
+3a,Badda -> Rampura,Mon,5:30 AM,14,30,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:40:02.335422
+3a,Badda -> Rampura,Mon,6:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:41:28.204642
+3a,Badda -> Rampura,Mon,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:48:36.808497
+3a,Badda -> Rampura,Mon,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:49:18.910498
+3a,Badda -> Rampura,Mon,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:49:59.573586
+3a,Badda -> Rampura,Mon,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:50:40.496836
+3a,Badda -> Rampura,Mon,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:51:20.929409
+3a,Badda -> Rampura,Mon,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:52:01.538533
+3a,Badda -> Rampura,Mon,9:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:52:44.853132
+3a,Badda -> Rampura,Mon,10:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:53:28.219270
+3a,Badda -> Rampura,Mon,10:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:54:09.029332
+3a,Badda -> Rampura,Mon,11:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:54:50.993981
+3a,Badda -> Rampura,Mon,11:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:55:32.285324
+3a,Badda -> Rampura,Mon,12:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:56:13.194364
+3a,Badda -> Rampura,Mon,12:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:56:55.616663
+3a,Badda -> Rampura,Mon,1:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:57:37.719798
+3a,Badda -> Rampura,Mon,1:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:58:21.994225
+3a,Badda -> Rampura,Mon,2:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:59:06.635488
+3a,Badda -> Rampura,Mon,2:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T00:59:51.844073
+3a,Badda -> Rampura,Mon,3:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:00:35.269270
+3a,Badda -> Rampura,Mon,3:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:01:20.619677
+3a,Badda -> Rampura,Mon,4:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:02:06.335069
+3a,Badda -> Rampura,Mon,4:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:02:51.859148
+3a,Badda -> Rampura,Mon,5:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:03:37.619516
+3a,Badda -> Rampura,Mon,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:04:23.285744
+3a,Badda -> Rampura,Mon,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:05:08.859283
+3a,Badda -> Rampura,Mon,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:05:55.386282
+3a,Badda -> Rampura,Mon,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:06:43.410942
+3a,Badda -> Rampura,Mon,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:07:30.885511
+3a,Badda -> Rampura,Mon,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:08:18.594167
+3a,Badda -> Rampura,Mon,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:09:06.294332
+3a,Badda -> Rampura,Mon,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:09:55.635208
+3a,Badda -> Rampura,Mon,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:10:45.216499
+3a,Badda -> Rampura,Mon,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:11:33.319356
+3a,Badda -> Rampura,Mon,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:12:23.892792
+3a,Badda -> Rampura,Mon,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:13:13.170983
+3a,Badda -> Rampura,Mon,11:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:14:03.594228
+3a,Badda -> Rampura,Tue,12:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:14:56.494234
+3a,Badda -> Rampura,Tue,12:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:15:46.566768
+3a,Badda -> Rampura,Tue,1:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:16:36.843936
+3a,Badda -> Rampura,Tue,1:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:17:28.735614
+3a,Badda -> Rampura,Tue,2:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:18:19.685588
+3a,Badda -> Rampura,Tue,2:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:19:13.035707
+3a,Badda -> Rampura,Tue,3:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:20:06.829186
+3a,Badda -> Rampura,Tue,3:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:20:58.708923
+3a,Badda -> Rampura,Tue,4:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:21:52.669470
+3a,Badda -> Rampura,Tue,4:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:22:47.094361
+3a,Badda -> Rampura,Tue,5:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:23:42.110718
+3a,Badda -> Rampura,Tue,5:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:24:37.794239
+3a,Badda -> Rampura,Tue,6:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:25:34.066495
+3a,Badda -> Rampura,Tue,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:26:29.779327
+3a,Badda -> Rampura,Tue,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:27:26.735591
+3a,Badda -> Rampura,Tue,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:28:23.244549
+3a,Badda -> Rampura,Tue,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:29:19.869522
+3a,Badda -> Rampura,Tue,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:30:18.864029
+3a,Badda -> Rampura,Tue,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:31:15.143254
+3a,Badda -> Rampura,Tue,9:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:32:12.869478
+3a,Badda -> Rampura,Tue,10:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:33:11.019806
+3a,Badda -> Rampura,Tue,10:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:34:08.369207
+3a,Badda -> Rampura,Tue,11:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:35:07.944215
+3a,Badda -> Rampura,Tue,11:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:36:06.169300
+3a,Badda -> Rampura,Tue,12:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:37:04.635476
+3a,Badda -> Rampura,Tue,12:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:38:04.964148
+3a,Badda -> Rampura,Tue,1:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:39:04.269806
+3a,Badda -> Rampura,Tue,1:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:40:05.769338
+3a,Badda -> Rampura,Tue,2:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:41:08.019293
+3a,Badda -> Rampura,Tue,2:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:42:10.319271
+3a,Badda -> Rampura,Tue,3:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:43:11.092954
+3a,Badda -> Rampura,Tue,3:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:44:14.519586
+3a,Badda -> Rampura,Tue,4:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:45:18.044190
+3a,Badda -> Rampura,Tue,4:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:46:26.344152
+3a,Badda -> Rampura,Tue,5:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:47:29.036216
+3a,Badda -> Rampura,Tue,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:48:32.219700
+3a,Badda -> Rampura,Tue,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:49:35.635839
+3a,Badda -> Rampura,Tue,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:50:39.716679
+3a,Badda -> Rampura,Tue,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:51:45.210679
+3a,Badda -> Rampura,Tue,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:52:49.719734
+3a,Badda -> Rampura,Tue,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:53:55.360874
+3a,Badda -> Rampura,Tue,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:54:59.519448
+3a,Badda -> Rampura,Tue,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:56:06.419620
+3a,Badda -> Rampura,Tue,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:57:14.169761
+3a,Badda -> Rampura,Tue,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:58:19.919810
+3a,Badda -> Rampura,Tue,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T01:59:28.319289
+3a,Badda -> Rampura,Tue,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:00:34.694126
+3a,Badda -> Rampura,Tue,11:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:01:42.419735
+3a,Badda -> Rampura,Wed,12:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:02:52.494248
+3a,Badda -> Rampura,Wed,12:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:04:00.785980
+3a,Badda -> Rampura,Wed,1:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:05:09.365723
+3a,Badda -> Rampura,Wed,1:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:06:19.069411
+3a,Badda -> Rampura,Wed,2:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:07:27.866401
+3a,Badda -> Rampura,Wed,2:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:08:39.409554
+3a,Badda -> Rampura,Wed,3:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:09:50.035984
+3a,Badda -> Rampura,Wed,3:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:11:00.135788
+3a,Badda -> Rampura,Wed,4:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:12:11.319739
+3a,Badda -> Rampura,Wed,4:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:13:23.181004
+3a,Badda -> Rampura,Wed,5:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:14:35.815361
+3a,Badda -> Rampura,Wed,5:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:15:48.844222
+3a,Badda -> Rampura,Wed,6:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:17:02.719410
+3a,Badda -> Rampura,Wed,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:18:28.792909
+3a,Badda -> Rampura,Wed,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:20:18.865723
+3a,Badda -> Rampura,Wed,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:22:08.387803
+3a,Badda -> Rampura,Wed,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:23:59.419733
+3a,Badda -> Rampura,Wed,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:25:48.269664
+3a,Badda -> Rampura,Wed,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:27:38.419448
+3a,Badda -> Rampura,Wed,9:30 AM,10,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:29:03.741084
+3a,Badda -> Rampura,Wed,10:00 AM,10,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:30:36.494354
+3a,Badda -> Rampura,Wed,10:30 AM,10,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:32:07.694163
+3a,Badda -> Rampura,Wed,11:00 AM,10,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:33:44.919393
+3a,Badda -> Rampura,Wed,11:30 AM,10,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:35:42.444647
+3a,Badda -> Rampura,Wed,12:00 PM,10,26,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:37:07.836742
+3a,Badda -> Rampura,Wed,12:30 PM,12,28,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:39:05.758444
+3a,Badda -> Rampura,Wed,1:00 PM,12,28,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:41:21.205188
+3a,Badda -> Rampura,Wed,1:30 PM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:43:07.396836
+3a,Badda -> Rampura,Wed,2:00 PM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:45:05.949267
+3a,Badda -> Rampura,Wed,2:30 PM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:47:22.544149
+3a,Badda -> Rampura,Wed,3:00 PM,8,16,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:49:29.157327
+3a,Badda -> Rampura,Wed,3:30 PM,7,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:51:11.419262
+3a,Badda -> Rampura,Wed,4:00 PM,7,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:52:53.919429
+3a,Badda -> Rampura,Wed,4:30 PM,7,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:55:04.867720
+3a,Badda -> Rampura,Wed,5:00 PM,7,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:57:21.095601
+3a,Badda -> Rampura,Wed,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T02:59:01.588204
+3a,Badda -> Rampura,Wed,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:00:55.179649
+3a,Badda -> Rampura,Wed,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:02:27.266508
+3a,Badda -> Rampura,Wed,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:04:21.944314
+3a,Badda -> Rampura,Wed,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:05:50.479181
+3a,Badda -> Rampura,Wed,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:07:25.760950
+3a,Badda -> Rampura,Wed,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:09:06.269454
+3a,Badda -> Rampura,Wed,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:10:40.679263
+3a,Badda -> Rampura,Wed,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:12:12.285066
+3a,Badda -> Rampura,Wed,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:13:36.269684
+3a,Badda -> Rampura,Wed,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:15:02.519527
+3a,Badda -> Rampura,Wed,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:16:39.557156
+3a,Badda -> Rampura,Wed,11:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:18:18.594213
+3a,Badda -> Rampura,Thu,12:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:20:10.757458
+3a,Badda -> Rampura,Thu,12:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:21:57.401158
+3a,Badda -> Rampura,Thu,1:00 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:24:18.828074
+3a,Badda -> Rampura,Thu,1:30 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:26:18.038505
+3a,Badda -> Rampura,Thu,2:00 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:28:07.779259
+3a,Badda -> Rampura,Thu,2:30 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:30:09.926286
+3a,Badda -> Rampura,Thu,3:00 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:31:47.544223
+3a,Badda -> Rampura,Thu,3:30 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:33:31.171311
+3a,Badda -> Rampura,Thu,4:00 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:35:16.983150
+3a,Badda -> Rampura,Thu,4:30 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:36:56.711824
+3a,Badda -> Rampura,Thu,5:00 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:39:01.879524
+3a,Badda -> Rampura,Thu,5:30 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:40:48.379354
+3a,Badda -> Rampura,Thu,6:00 AM,8,18,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:42:41.259386
+3a,Badda -> Rampura,Thu,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:44:11.620962
+3a,Badda -> Rampura,Thu,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:45:59.588701
+3a,Badda -> Rampura,Thu,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:47:48.366687
+3a,Badda -> Rampura,Thu,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:49:28.010901
+3a,Badda -> Rampura,Thu,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:51:24.326401
+3a,Badda -> Rampura,Thu,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:53:28.473738
+3a,Badda -> Rampura,Thu,9:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:55:30.944078
+3a,Badda -> Rampura,Thu,10:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:57:39.143977
+3a,Badda -> Rampura,Thu,10:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T03:59:30.893966
+3a,Badda -> Rampura,Thu,11:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:01:27.194207
+3a,Badda -> Rampura,Thu,11:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:03:20.685606
+3a,Badda -> Rampura,Thu,12:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:05:25.922169
+3a,Badda -> Rampura,Thu,12:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:07:22.816686
+3a,Badda -> Rampura,Thu,1:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:09:05.917440
+3a,Badda -> Rampura,Thu,1:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:10:44.315342
+3a,Badda -> Rampura,Thu,2:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:12:27.469727
+3a,Badda -> Rampura,Thu,2:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:14:03.869674
+3a,Badda -> Rampura,Thu,3:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:15:37.735841
+3a,Badda -> Rampura,Thu,3:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:17:13.684989
+3a,Badda -> Rampura,Thu,4:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:18:50.844235
+3a,Badda -> Rampura,Thu,4:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:20:27.377207
+3a,Badda -> Rampura,Thu,5:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:22:03.359152
+3a,Badda -> Rampura,Thu,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:23:39.169356
+3a,Badda -> Rampura,Thu,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:25:14.293977
+3a,Badda -> Rampura,Thu,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:26:57.860631
+3a,Badda -> Rampura,Thu,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:28:47.094087
+3a,Badda -> Rampura,Thu,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:30:29.608623
+3a,Badda -> Rampura,Thu,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:32:07.444031
+3a,Badda -> Rampura,Thu,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:33:44.894382
+3a,Badda -> Rampura,Thu,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:35:24.692352
+3a,Badda -> Rampura,Thu,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:37:04.635879
+3a,Badda -> Rampura,Thu,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:38:43.264157
+3a,Badda -> Rampura,Thu,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:40:24.566678
+3a,Badda -> Rampura,Thu,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:42:03.093920
+3a,Badda -> Rampura,Thu,11:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:43:43.566313
+3a,Badda -> Rampura,Fri,12:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:45:26.762800
+3a,Badda -> Rampura,Fri,12:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:47:07.115612
+3a,Badda -> Rampura,Fri,1:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:48:48.079624
+3a,Badda -> Rampura,Fri,1:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:50:30.569813
+3a,Badda -> Rampura,Fri,2:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:52:12.266617
+3a,Badda -> Rampura,Fri,2:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:53:56.919429
+3a,Badda -> Rampura,Fri,3:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:55:39.508521
+3a,Badda -> Rampura,Fri,3:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:57:21.960777
+3a,Badda -> Rampura,Fri,4:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T04:59:05.310921
+3a,Badda -> Rampura,Fri,4:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:00:49.361146
+3a,Badda -> Rampura,Fri,5:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:02:33.744131
+3a,Badda -> Rampura,Fri,5:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:04:19.769773
+3a,Badda -> Rampura,Fri,6:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:06:05.593947
+3a,Badda -> Rampura,Fri,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:07:51.069442
+3a,Badda -> Rampura,Fri,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:09:38.344271
+3a,Badda -> Rampura,Fri,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:11:23.860584
+3a,Badda -> Rampura,Fri,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:13:10.669265
+3a,Badda -> Rampura,Fri,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:14:56.644229
+3a,Badda -> Rampura,Fri,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:16:42.745633
+3a,Badda -> Rampura,Fri,9:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:18:30.043970
+3a,Badda -> Rampura,Fri,10:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:20:18.860607
+3a,Badda -> Rampura,Fri,10:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:22:05.721752
+3a,Badda -> Rampura,Fri,11:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:23:54.869369
+3a,Badda -> Rampura,Fri,11:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:25:42.572303
+3a,Badda -> Rampura,Fri,12:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:27:31.510867
+3a,Badda -> Rampura,Fri,12:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:29:21.235964
+3a,Badda -> Rampura,Fri,1:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:31:13.716670
+3a,Badda -> Rampura,Fri,1:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:33:04.416820
+3a,Badda -> Rampura,Fri,2:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:34:55.885689
+3a,Badda -> Rampura,Fri,2:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:36:47.653374
+3a,Badda -> Rampura,Fri,3:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:38:38.294166
+3a,Badda -> Rampura,Fri,3:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:40:30.908752
+3a,Badda -> Rampura,Fri,4:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:42:23.543970
+3a,Badda -> Rampura,Fri,4:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:44:16.843962
+3a,Badda -> Rampura,Fri,5:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:46:10.064257
+3a,Badda -> Rampura,Fri,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:48:03.510926
+3a,Badda -> Rampura,Fri,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:49:56.415513
+3a,Badda -> Rampura,Fri,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:51:50.319285
+3a,Badda -> Rampura,Fri,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:53:45.935626
+3a,Badda -> Rampura,Fri,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:55:40.310892
+3a,Badda -> Rampura,Fri,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:57:35.959392
+3a,Badda -> Rampura,Fri,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T05:59:30.086412
+3a,Badda -> Rampura,Fri,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:01:25.660708
+3a,Badda -> Rampura,Fri,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:03:22.644287
+3a,Badda -> Rampura,Fri,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:05:18.010916
+3a,Badda -> Rampura,Fri,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:07:15.244301
+3a,Badda -> Rampura,Fri,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:09:11.194227
+3a,Badda -> Rampura,Fri,11:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:11:08.460922
+3a,Badda -> Rampura,Sat,12:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:13:08.019283
+3a,Badda -> Rampura,Sat,12:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:15:05.535582
+3a,Badda -> Rampura,Sat,1:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:17:02.510802
+3a,Badda -> Rampura,Sat,1:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:19:00.693939
+3a,Badda -> Rampura,Sat,2:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:20:58.965379
+3a,Badda -> Rampura,Sat,2:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:22:59.285755
+3a,Badda -> Rampura,Sat,3:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:24:59.460788
+3a,Badda -> Rampura,Sat,3:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:26:58.029703
+3a,Badda -> Rampura,Sat,4:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:28:58.416382
+3a,Badda -> Rampura,Sat,4:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:31:00.819403
+3a,Badda -> Rampura,Sat,5:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:33:01.713905
+3a,Badda -> Rampura,Sat,5:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:35:04.094276
+3a,Badda -> Rampura,Sat,6:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:37:06.710907
+3a,Badda -> Rampura,Sat,6:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:39:08.835713
+3a,Badda -> Rampura,Sat,7:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:41:12.244169
+3a,Badda -> Rampura,Sat,7:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:43:14.929562
+3a,Badda -> Rampura,Sat,8:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:45:17.669526
+3a,Badda -> Rampura,Sat,8:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:47:20.319418
+3a,Badda -> Rampura,Sat,9:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:49:22.969798
+3a,Badda -> Rampura,Sat,9:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:51:26.860471
+3a,Badda -> Rampura,Sat,10:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:53:31.544110
+3a,Badda -> Rampura,Sat,10:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:55:34.861963
+3a,Badda -> Rampura,Sat,11:00 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:57:40.969340
+3a,Badda -> Rampura,Sat,11:30 AM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T06:59:45.744210
+3a,Badda -> Rampura,Sat,12:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:01:49.669337
+3a,Badda -> Rampura,Sat,12:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:03:55.215412
+3a,Badda -> Rampura,Sat,1:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:05:59.735524
+3a,Badda -> Rampura,Sat,1:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:08:06.844178
+3a,Badda -> Rampura,Sat,2:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:10:14.529976
+3a,Badda -> Rampura,Sat,2:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:12:22.666408
+3a,Badda -> Rampura,Sat,3:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:14:29.219619
+3a,Badda -> Rampura,Sat,3:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:16:38.269735
+3a,Badda -> Rampura,Sat,4:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:18:49.444383
+3a,Badda -> Rampura,Sat,4:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:20:58.869439
+3a,Badda -> Rampura,Sat,5:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:23:07.816739
+3a,Badda -> Rampura,Sat,5:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:25:17.909425
+3a,Badda -> Rampura,Sat,6:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:27:26.844369
+3a,Badda -> Rampura,Sat,6:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:29:36.893090
+3a,Badda -> Rampura,Sat,7:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:31:49.135524
+3a,Badda -> Rampura,Sat,7:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:33:59.285656
+3a,Badda -> Rampura,Sat,8:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:36:09.969309
+3a,Badda -> Rampura,Sat,8:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:38:20.019439
+3a,Badda -> Rampura,Sat,9:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:40:33.069501
+3a,Badda -> Rampura,Sat,9:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:42:46.266646
+3a,Badda -> Rampura,Sat,10:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:44:57.619075
+3a,Badda -> Rampura,Sat,10:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:47:11.435879
+3a,Badda -> Rampura,Sat,11:00 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:49:23.569639
+3a,Badda -> Rampura,Sat,11:30 PM,6,12,via Bir Uttam Rafiqul Islam Ave,3.3,1.0,2026-03-27T07:51:37.444134

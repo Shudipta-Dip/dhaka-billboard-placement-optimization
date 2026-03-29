@@ -1,0 +1,8 @@
+segment_id,segment_name,avg_max_minutes,distance_km,mins_per_km,internal_volume_score
+1,Azampur -> Airport,11.33,3.3,3.43,0.467
+2,Airport -> Kuril,10.32,3.3,3.13,0.426
+3,Kuril -> Badda,24.98,4.7,5.32,0.725
+4,Badda -> Rampura,13.54,3.3,4.1,0.559
+5,Rampura -> Malibag,13.95,1.9,7.34,1.0
+6,Malibag -> Shantinagar,5.96,1.2,4.97,0.677
+7,Shantinagar -> Gulisthan,14.6,3.2,4.56,0.621

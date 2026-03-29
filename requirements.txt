@@ -1,0 +1,6 @@
+undetected-chromedriver
+selenium
+pandas
+beautifulsoup4
+requests
+Pillow

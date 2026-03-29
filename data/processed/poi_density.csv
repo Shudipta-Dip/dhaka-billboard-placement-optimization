@@ -1,0 +1,8 @@
+segment_id,segment_name,poi_count,normalized_poi_score
+1,Azampur -> Airport,21,0.247
+2,Airport -> Kuril,36,0.424
+3,Kuril -> Badda,85,1.0
+4,Badda -> Rampura,61,0.718
+5,Rampura -> Malibag,20,0.235
+6,Malibag -> Shantinagar,40,0.471
+7,Shantinagar -> Gulisthan,49,0.576
